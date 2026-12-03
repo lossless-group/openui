@@ -16,13 +16,13 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@google/adk": "^1.2.0",
+    "@google/adk": "^2.5.0",
     "@openuidev/intelligent-ui-library": "0.0.2",
     "@openuidev/lang-core": "1.1.1",
     "@openuidev/react-headless": "0.18.8",
     "@openuidev/react-lang": "1.1.1",
     "@openuidev/react-ui": "0.18.7",
-    "adk-llm-bridge": "^0.5.3",
+    "adk-llm-bridge": "^0.7.5",
     "next": "^16.3.8",
     "react": "19.2.3",
     "react-dom": "19.2.3",
